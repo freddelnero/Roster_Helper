@@ -1,19 +1,14 @@
-# Game Roster Organizer 
-- It helps keep on track of who is on the roster and who has confirmed or not.
+# Roster_Helper
 
-The project seems to be useful because it is really simple and easy to use 
-and it helps to keep on track of who has confirmed for a roster list.
-It can be used for a lot of different situations: A soccer game, a dinner, a trip...
+Roster_Helper is a Flutter app for people organizing pickup games, parties,
+or other group events (basically any activity you need to confirm people or
+split them into 2 different teams). It helps you keep track of who's on the roster and
+who has confirmed, so you can see how many people to expect.
 
-To run the program, go inside the folder to_dont_list, make sure
-that pubspec is inside and in the terminal run "flutter pub get" 
-to download and solve all packages listed in pubspec,
-and then run "flutter run" in the terminal. 
+## What you can do
 
-The codes were based on the first 2 flutter projects I had, 
-and the modifications and addition comes from searching in: 
-(https://api.flutter.dev/flutter/widgets/State/setState.html)
-(https://docs.flutter.dev/cookbook/lists/basic-list)
-(https://api.flutter.dev/flutter/material/showDialog.html)
-
+- Add and remove people to the roster.
+- Mark each person as confirmed or unconfirmed.
+- Randomly split confirmed players into a Red Team and a Blue Team and view both teams in a table.
+  
 
