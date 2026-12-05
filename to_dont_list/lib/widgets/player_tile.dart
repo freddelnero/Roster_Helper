@@ -9,9 +9,9 @@ class PlayerTile extends StatelessWidget {
     required this.onRemove, // Callback for when the remove button is pressed
   });
 
-  final Player player;
-  final VoidCallback onToggle;
-  final VoidCallback onRemove;
+  final Player player; // The player object to display
+  final VoidCallback onToggle; // Callback for when the player is tapped
+  final VoidCallback onRemove; // Callback for when the remove button is pressed
 
   @override
   Widget build(BuildContext context) {
