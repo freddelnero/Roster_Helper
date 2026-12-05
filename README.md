@@ -27,7 +27,7 @@ you can make 2 different teams, or you could also just have a roster for somethi
 
 ![You can make people confirmed or not confirmed , by clicking in their names!](images/confirmed.png)
 
-![You can build 2 different teams with all confirmed people]!(images/confirmed2.png)
+![You can build 2 different teams with all confirmed people!](images/confirmed2.png)
 
 ![By clicking in the big button "split teams", you can have this table!](images/teams.png)
 
